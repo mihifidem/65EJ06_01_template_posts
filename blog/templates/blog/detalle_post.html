@@ -1,0 +1,12 @@
+{% extends "blog/base.html" %}
+
+{% block title %}{{ post.titulo }} - Mi Blog{% endblock %}
+
+{% block content %}
+  <article>
+    <h2>{{ post.titulo }}</h2>
+    <p><strong>{{ post.autor }}</strong> - {{ post.fecha_publicacion|date:"d M Y" }}</p>
+    <p>{{ post.contenido }}</p>
+  </article>
+  <a href="/">← Volver al inicio</a>
+{% endblock %}
